@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    
+    <!-- Water Droplet Gradient -->
+    <linearGradient id="dropGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+
+    <!-- Highlight Reflection -->
+    <linearGradient id="highlightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    
+    <!-- Outer Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Maskable / Fitted Rounded Rounded Rect base -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Outer Glow of the drop -->
+  <circle cx="256" cy="296" r="110" fill="#0ea5e9" opacity="0.15" filter="url(#glow)" />
+
+  <!-- Main Water Droplet Path -->
+  <path d="M256,96 C256,96 146,242 146,312 C146,372.77 195.23,422 256,422 C316.77,422 366,372.77 366,312 C366,242 256,96 256,96 Z" fill="url(#dropGrad)" />
+
+  <!-- Inner Shine Reflection representing professional depth -->
+  <path d="M256,128 C256,128 172,258 172,312 C172,318 174,324 176,330 C190,260 256,150 256,150 C256,150 322,260 336,330 C338,324 340,318 340,312 C340,258 256,128 256,128 Z" fill="url(#highlightGrad)" opacity="0.35" />
+
+  <!-- Dynamic splash ring / water ripples around the base for polished accent -->
+  <ellipse cx="256" cy="400" rx="72" ry="12" fill="#ffffff" opacity="0.2" />
+  <ellipse cx="256" cy="400" rx="48" ry="8" fill="#ffffff" opacity="0.1" />
+
+  <!-- Subtle star sparkle in top right -->
+  <path d="M360,180 L363,190 L373,193 L363,196 L360,206 L357,196 L347,193 L357,190 Z" fill="#ffffff" opacity="0.9" />
+  <path d="M160,240 L161.5,245 L166.5,246.5 L161.5,248 L160,253 L158.5,248 L153.5,246.5 L158.5,245 Z" fill="#ffffff" opacity="0.75" />
+</svg>
